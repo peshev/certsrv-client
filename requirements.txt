@@ -1,0 +1,1 @@
+certsrv[ntlm] @ git+https://github.com/magnuswatn/certsrv.git

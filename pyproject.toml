@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "certsrv-client"
+version = "0.0.1"
+description = "CLI tool to issue certificates using the MS ADCS CertSrv web application"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "certsrv[ntlm] @ git+https://github.com/magnuswatn/certsrv.git",
+    "cryptography>=42",
+]
+
+[project.urls]
+Homepage = "https://github.com/peshev/certsrv-client"
+
+[project.scripts]
+certsrv-client = "certsrv_client:main"
+
+[tool.setuptools]
+py-modules = ["certsrv_client"]
